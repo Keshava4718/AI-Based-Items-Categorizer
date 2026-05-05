@@ -33,7 +33,9 @@ milk
 }
 
 
-How to Run
+---
+
+## 📂 How To Run
 
 pip install ollama
 python categorizer.py
