@@ -1,0 +1,56 @@
+{
+  "Fruits": [
+    "apple",
+    "banana",
+    "mango",
+    "orange"
+  ],
+  "Vegetables": [
+    "carrot",
+    "spinach",
+    "potato",
+    "broccoli"
+  ],
+  "Grains": [
+    "rice",
+    "wheat",
+    "oats"
+  ],
+  "Dairy": [
+    "milk",
+    "cheese",
+    "yogurt",
+    "butter"
+  ],
+  "Meat": [
+    "chicken",
+    "egg",
+    "fish",
+    "mutton"
+  ],
+  "Electronics": [
+    "laptop",
+    "mobile",
+    "keyboard",
+    "monitor",
+    "watch"
+  ],
+  "Clothing": [
+    "shirt",
+    "jeans",
+    "jacket",
+    "shoes"
+  ],
+  "Household Items": [
+    "pen",
+    "notebook",
+    "water bottle",
+    "table",
+    "chair",
+    "sofa",
+    "bed",
+    "fan",
+    "air conditioner",
+    "refrigerator"
+  ]
+}
