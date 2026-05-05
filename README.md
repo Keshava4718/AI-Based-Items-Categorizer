@@ -32,10 +32,3 @@ milk
   "dairy": ["milk"]
 }
 
-
----
-
-## 📂 How To Run
-
-pip install ollama
-python categorizer.py
